@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-17)
+## Unreleased (2026-12-10)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`dd10ee5`](https://github.com/stdlib-js/stdlib/commit/dd10ee5859af0a0e6f71bb998832ca0786ad2053) - add missing parameter [(#12565)](https://github.com/stdlib-js/stdlib/pull/12565)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`dd10ee5`](https://github.com/stdlib-js/stdlib/commit/dd10ee5859af0a0e6f71bb998832ca0786ad2053) - **fix:** add missing parameter [(#12565)](https://github.com/stdlib-js/stdlib/pull/12565) _(by Philipp Burckhardt, Athan Reines)_
 -   [`75a9f4d`](https://github.com/stdlib-js/stdlib/commit/75a9f4dfad0a296d9d57a475e683cf023d977151) - **bench:** refactor to use string interpolation in `@stdlib/random-streams` [(#11422)](https://github.com/stdlib-js/stdlib/pull/11422) _(by Karan Anand)_
 
 </details>
@@ -24,9 +35,11 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Athan Reines
 -   Karan Anand
+-   Philipp Burckhardt
 
 </section>
 
